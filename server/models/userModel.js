@@ -5,8 +5,14 @@ const userSchema = mongoose.Schema(
     name: { type: String, required: true },
     email: { type: String, required: true, unique },
     password: { type: String, required, hidden },
+    expenses: [
+    {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Expense" 
+    }
+  ]
   },
   { timestamps: true }
 );
 
-export default mongoose.model("User", userSchema);
+export const User =  mongoose.model("User", userSchema);

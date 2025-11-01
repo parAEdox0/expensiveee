@@ -5,7 +5,7 @@ import mongoose from "mongoose";
 const app = express();
 
 app.get("/", (req, res) => {
-  res.render(/home/paraedox/Programming/MERN/expensiveee/server/templates/index.html);
+  res.send("Fuck you");
 });
 
 mongoose
